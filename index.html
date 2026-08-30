@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROHMAAZ | Luxury Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">ROHMAAZ</h1>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="small-title">THE ART OF FRAGRANCE</p>
+        <h2>Luxury That<br><span>Speaks For You.</span></h2>
+        <p>
+            Discover the signature fragrances of ROHMAAZ,
+            created for unforgettable moments.
+        </p>
+
+        <a href="#collection" class="gold-btn">EXPLORE COLLECTION</a>
+    </div>
+</section>
+
+<section id="collection" class="collection">
+    <p class="section-small">OUR COLLECTION</p>
+    <h2>Signature Fragrances</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Prestige</h3>
+            <p>Elegant • Rich • Timeless</p>
+            <button onclick="orderPerfume('Prestige')">ORDER NOW</button>
+        </div>
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Grace</h3>
+            <p>Soft • Beautiful • Refined</p>
+            <button onclick="orderPerfume('Grace')">ORDER NOW</button>
+        </div>
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Sultan</h3>
+            <p>Bold • Powerful • Royal</p>
+            <button onclick="orderPerfume('Sultan')">ORDER NOW</button>
+        </div>
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Legend</h3>
+            <p>Classic • Strong • Iconic</p>
+            <button onclick="orderPerfume('Legend')">ORDER NOW</button>
+        </div>
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Treasure</h3>
+            <p>Rare • Warm • Precious</p>
+            <button onclick="orderPerfume('Treasure')">ORDER NOW</button>
+        </div>
+
+        <div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>Fusion</h3>
+            <p>Modern • Fresh • Magnetic</p>
+            <button onclick="orderPerfume('Fusion')">ORDER NOW</button>
+        </div>
+<div class="product-card">
+            <div class="perfume-box">R</div>
+            <h3>maalik</h3>
+            <p>royal • powerful • majestic</p>
+            <button onclick="orderPerfume('maalik')">ORDER NOW</button>
+        </div>
+        
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div>
+        <p class="section-small">ABOUT ROHMAAZ</p>
+        <h2>A Fragrance.<br>A Signature.</h2>
+        <p>
+            ROHMAAZ brings together elegance, confidence and
+            unforgettable fragrance in every bottle.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <p class="section-small">GET IN TOUCH</p>
+    <h2>Contact ROHMAAZ</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">SEND MESSAGE</button>
+    </form>
+</section>
+
+<footer>
+    <h2>ROHMAAZ</h2>
+    <p>Luxury Perfumes • Made With Elegance</p>
+    <p>© 2026 ROHMAAZ. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

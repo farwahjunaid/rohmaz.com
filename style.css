@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f6f0e5;
+    color: #171717;
+}
+
+/* NAVBAR */
+
+header {
+    background: #0d0d0d;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f6f0e5;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(90deg, #f6f0e5 35%, rgba(246,240,229,0.65)),
+        url("perfume.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small-title,
+.section-small {
+    color: #a17c16;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 65px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero h2 span {
+    color: #a17c16;
+}
+
+.hero p {
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.gold-btn,
+button {
+    background: #171717;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 14px 25px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gold-btn:hover,
+button:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+/* COLLECTION */
+
+.collection {
+    padding: 90px 7%;
+    text-align: center;
+}
+
+.collection h2,
+.about h2,
+.contact h2 {
+    font-size: 45px;
+    margin-bottom: 50px;
+}
+
+.product-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: #fffaf0;
+    padding: 30px;
+    border: 1px solid #d4af37;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.perfume-box {
+    height: 260px;
+    background: #111;
+    color: #d4af37;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    margin-bottom: 25px;
+}
+
+.product-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #777;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* ABOUT */
+
+.about {
+    background: #111;
+    color: #f6f0e5;
+    padding: 100px 12%;
+}
+
+.about h2 {
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.about p:last-child {
+    max-width: 600px;
+    line-height: 1.8;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 35px;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 16px;
+    border: 1px solid #c9b77d;
+    background: #fffaf0;
+    font-size: 15px;
+    outline: none;
+}
+
+textarea {
+    height: 140px;
+    resize: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0d0d0d;
+    color: #f6f0e5;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    color: #d4af37;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+    color: #aaa;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 50px 7%;
+    }
+
+    .hero h2 {
+        font-size: 45px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .collection h2,
+    .about h2,
+    .contact h2 {
+        font-size: 35px;
+    }
+}
